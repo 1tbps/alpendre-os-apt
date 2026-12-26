@@ -262,3 +262,23 @@ Description: cantos arredondados e contorno colorido nas janelas (Alpendre OS)
  destaque na janela ativa.
  Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
 
+Package: alpendre-release
+Version: 14~dev11
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg
+Filename: pool/forky/a/alpendre-release/alpendre-release_14~dev11_all.deb
+Size: 14588
+MD5sum: c490c6b31aff5cded63c231dfa92a9be
+SHA1: d467aa05f8470bf7ea68f7c86c967847e5ec74f9
+SHA256: 4c39b6159176e03021ba5bd7b4d08058add97d70ee8370f800ffc52b2a3c5ebe
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/alpendre-os-debian
+Description: identificação do Alpendre OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Debian pelos do
+ Alpendre OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Debian não devolvem o nome "Debian" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
