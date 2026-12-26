@@ -21,6 +21,29 @@ Description: aparência do Alpendre OS no Cinnamon (Linux Mint)
  numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
  e lixeira à vista).
 
+Package: alpendre-cinnamon-tema
+Version: 2026.12.26
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 120
+Depends: cinnamon, mint-themes, mint-y-icons, bibata-cursor-theme | mint-cursor-themes, python3, python3-pil, libglib2.0-bin, slick-greeter
+Recommends: alpendre-papeis-de-parede, numlockx
+Filename: pool/comum/a/alpendre-cinnamon-tema/alpendre-cinnamon-tema_2026.12.26_all.deb
+Size: 15520
+MD5sum: 0e30b8875af05dcde08bd8f5664a3951
+SHA1: b8c72ccfbcaa8c6cc33284a66b3b84638a873d63
+SHA256: 85f1143e0f7e7249665f7048af5c4c4ec9c1b6a543e1eb3c57335beb97f59963
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no Cinnamon (Linux Mint)
+ Temas Alpendre Escuro (padrão) e Alpendre Claro, feitos no próprio computador a
+ partir dos temas Mint-Y com as cores do Alpendre: acompanham as atualizações do
+ Mint. Traz também a porta do Alpendre no botão do menu, os papéis de parede do
+ Alpendre em Configurações > Fundos de tela, a tela de login do Alpendre (teclado
+ numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
+ e lixeira à vista).
+
 Package: alpendre-corporativo
 Version: 2026.12.17
 Architecture: all
