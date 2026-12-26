@@ -1,0 +1,27 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Alpendre OS
+Label: Alpendre OS
+Suite: pop-resolute
+Codename: pop-resolute
+Version: 26.04
+Date: Sat, 26 Dec 2026 13:28:01 +0000
+Architectures: amd64 all
+Components: main
+Description: Alpendre OS base Pop!_OS 26.04 (COSMIC): pacotes próprios
+MD5Sum:
+ 46d84c1f5fc9cca4e9db9f1feb65ff21            11541 main/binary-amd64/Packages
+ b4ac651bbd2bf93f8b9747d9c061bddf             4503 main/binary-amd64/Packages.gz
+ 51f6cb2c976613003a7eb94577c80092               97 main/binary-amd64/Release
+SHA256:
+ ac73470b23338743a4a82339658a950b9fe68f849ac9ba9e0506964d124b0577            11541 main/binary-amd64/Packages
+ ec583cf94756fc71004f8ced1e9e3a89c0a1c501e71e53380c42a5e0b8bcff4f             4503 main/binary-amd64/Packages.gz
+ 857387097ff8f7b7f1d2e0ca28625b7d3f92158c3a6629a9b00576301d66a895               97 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCay/A4QAKCRBN9zZ0pab8
+AFBxAP4rAfth7LCfXmYB6SedK/xuAtSNOBFQOGD05rfXN/NhsQD9FA1a5jCxLJ0h
+a9TxBgWttq9unwz2XBMoWPS02cfiggM=
+=84qV
+-----END PGP SIGNATURE-----

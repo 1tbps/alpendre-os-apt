@@ -1,0 +1,244 @@
+Package: alpendre-cinnamon-tema
+Version: 2026.12.23.2
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 120
+Depends: cinnamon, mint-themes, mint-y-icons, bibata-cursor-theme | mint-cursor-themes, python3, python3-pil, libglib2.0-bin, slick-greeter
+Recommends: alpendre-papeis-de-parede, numlockx
+Filename: pool/comum/a/alpendre-cinnamon-tema/alpendre-cinnamon-tema_2026.12.23.2_all.deb
+Size: 15540
+MD5sum: 296eb59ac51617458ef7f2b9d9420898
+SHA1: 15d168955cffd6ca4166b787b40ab1417d7b2a63
+SHA256: 23218cc3de4a1caf6f0b12aa229921a0b914fcd5b8407310125d333579535f40
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no Cinnamon (Linux Mint)
+ Temas Alpendre Escuro (padrão) e Alpendre Claro, feitos no próprio computador a
+ partir dos temas Mint-Y com as cores do Alpendre: acompanham as atualizações do
+ Mint. Traz também a porta do Alpendre no botão do menu, os papéis de parede do
+ Alpendre em Configurações > Fundos de tela, a tela de login do Alpendre (teclado
+ numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
+ e lixeira à vista).
+
+Package: alpendre-corporativo
+Version: 2026.12.17
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 100
+Depends: kdialog | zenity, pkexec, dbus-bin, network-manager, winbind, libnss-winbind, libpam-winbind, samba-common-bin, samba, bind9-host, krb5-user, acl, cifs-utils, smbclient, keyutils, systemd-timesyncd
+Recommends: network-manager-sstp, sstp-client
+Filename: pool/comum/a/alpendre-corporativo/alpendre-corporativo_2026.12.17_all.deb
+Size: 14128
+MD5sum: 9843e27ea58eaec05dfe6f92e6d77563
+SHA1: 99922508f1b060f786c665b3d5f924acb2a95823
+SHA256: e439acfb1e350c7dc157877efa22fb3e4296984ffffe17535add1b2b35a0aeaa
+Section: admin
+Priority: optional
+Description: Alpendre OS: ferramentas para rede de empresa (Active Directory)
+ "Entrar no domínio" (winbind, com DNS ajustado sozinho na conexão) e "Pasta do
+ scanner" (a impressora grava as digitalizações neste computador). O login pelo
+ domínio e o servidor Samba ficam desligados até as ferramentas serem usadas.
+
+Package: alpendre-digitacao
+Version: 0.4.0~dev6
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 15012
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/a/alpendre-digitacao/alpendre-digitacao_0.4.0~dev6_all.deb
+Size: 14581360
+MD5sum: 88e62ae38aecfcb8979e3cc089e2eb5f
+SHA1: b6406922898ce768e2df713a82dc6011098c126c
+SHA256: c42a2968059d5e6362daef33fc60348bde37c0997b5f6c44b4b223fa3b8faf9d
+Section: education
+Priority: optional
+Description: Alpendre Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
+Package: alpendre-etiqueta
+Version: 2026.12.23
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 172
+Depends: iproute2
+Recommends: kdialog | zenity, pkexec, network-manager
+Suggests: conky-std
+Filename: pool/comum/a/alpendre-etiqueta/alpendre-etiqueta_2026.12.23_all.deb
+Size: 10316
+MD5sum: 1f438607f45c800d9c8fa68323d58f01
+SHA1: 368d0f1c46deb225c0ee657b03c7c4c8fd3d8c1d
+SHA256: a1dd6fc752cf9841fb28b235cf361ff19095d5adaca11d5b46cd7c22b596f5ba
+Section: admin
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: etiqueta do computador no papel de parede (Alpendre OS)
+ Mostra no canto da área de trabalho o nome do computador e o que estiver em
+ /etc/alpendre/info-maquina.conf (Patrimônio, IP, domínio, usuário, número de
+ série...), como o BGInfo do Windows. Traz o widget do KDE Plasma, o
+ alpendre-info-maquina (usado também pelo conky no COSMIC e no Cinnamon) e o
+ "Patrimônio do computador" para gravar o número de patrimônio.
+
+Package: alpendre-grub-tema
+Version: 2026.12.20
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 988
+Depends: grub-common
+Filename: pool/comum/a/alpendre-grub-tema/alpendre-grub-tema_2026.12.20_all.deb
+Size: 596812
+MD5sum: b9b7e7ba2b65ce9ca995e301a6e0b2ee
+SHA1: d2db5364636323f3658a79464c713bf6bd7d4f80
+SHA256: 52d3412f6fc6c65691409c9aa17ee30bc1f9a42130e28f57b984baf839a3e661
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: tema do menu do GRUB do Alpendre OS
+ O mesmo visual dos temas do Ventoy do Alpendre: fundo Túnel subterrâneo antigo
+ com uma sombra suave à esquerda, sem painel, seleção em branco translúcido, o
+ logo do Alpendre OS e os textos em português. Cada sistema do dual boot aparece
+ com o seu ícone na cor da marca (Windows, outras distribuições). Usado no menu
+ do pendrive e, com dual boot, no do sistema instalado.
+
+Package: alpendre-icones-extras
+Version: 2026.12.11
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 132592
+Depends: breeze-icon-theme
+Filename: pool/comum/a/alpendre-icones-extras/alpendre-icones-extras_2026.12.11_all.deb
+Size: 6257116
+MD5sum: 2c9299bf3451caccecec666e34a824e5
+SHA1: dff358669b8422a7256ed233fb9f459aa9bb5559
+SHA256: bd93e9eb1a89615ec9a06568a42db2cdfd06a877c4ac610428ac419c4e0d6bba
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: temas de ícones extras do Alpendre OS (Kora e Colloid)
+ Temas de ícones feitos para o KDE que não estão nos repositórios das distribuições,
+ empacotados a partir do código original em versão fixa: Kora, Kora Grey e Colloid
+ (bikass/kora e vinceliuice/Colloid-icon-theme, GPL-3.0).
+ Aparecem em Configurações do sistema > Ícones.
+
+Package: alpendre-kde-tema
+Version: 2026.12.24
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 1476
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme
+Recommends: alpendre-kwin-cantos, alpendre-kwin-botoes
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.24_all.deb
+Size: 1025480
+MD5sum: 463b2d75425773289a91a450230237ea
+SHA1: 9eb2dea26e9a417928d761f5d97be77fbaef21aa
+SHA256: a459d4ab7730ca1552139d81de4344aa9150007abefda98bcdb86a164ed84ffc
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-oh-my-bash
+Version: 2026.12.11
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 6896
+Depends: bash
+Recommends: git, bash-completion
+Filename: pool/comum/a/alpendre-oh-my-bash/alpendre-oh-my-bash_2026.12.11_all.deb
+Size: 4145176
+MD5sum: 0c4b43adc0780dabfdd67c28225a0684
+SHA1: bca27509e35b30a98b09a29a75935f47cebfb4d5
+SHA256: 4ef8b09f13b3f2383723f2fae0e5b7f35f87d87ae723cca88d9568302862355e
+Section: shells
+Priority: optional
+Homepage: https://github.com/ohmybash/oh-my-bash
+Description: Oh My Bash no terminal dos novos usuários (Alpendre OS)
+ Oh My Bash (licença MIT) instalado para todo o sistema em /usr/share/oh-my-bash,
+ numa versão fixa. O /etc/skel/.bashrc do Alpendre liga o Oh My Bash (tema "font"),
+ então todo usuário novo já entra com ele, inclusive os usuários do domínio.
+
+Package: alpendre-papeis-de-parede
+Version: 2026.12.23.1
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 34796
+Filename: pool/comum/a/alpendre-papeis-de-parede/alpendre-papeis-de-parede_2026.12.23.1_all.deb
+Size: 35244180
+MD5sum: d01a073308c8fe883fd129f446425939
+SHA1: f074434d1853806d132c19f5ff03adef1ccb5f8d
+SHA256: 8bb2c300fa8a157dc0fab24a6dd069258a3858b8b860cf5f99aa35526bcda9b5
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: papéis de parede do Alpendre OS
+ Os papéis de parede do Alpendre OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
+Package: alpendre-plymouth
+Version: 2026.12.20.1
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 720
+Depends: plymouth, plymouth-label, plymouth-theme-spinner | plymouth-themes, fonts-noto-core
+Filename: pool/comum/a/alpendre-plymouth/alpendre-plymouth_2026.12.20.1_all.deb
+Size: 286624
+MD5sum: 98eefb6ad58d50255a796c96f5ad843f
+SHA1: 7b24d6428b9c2e235da7cd6c099847bc9cd27665
+SHA256: 4de523b1bb860e1718fd2877110bd793276edf0aaf2e8c93494a81c8c03f015a
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: tela de inicialização do Alpendre OS (Plymouth)
+ Fundo preto com o logo do fabricante do computador no centro (o mesmo que a BIOS mostra, lido da
+ tabela BGRT do UEFI, sem a tela piscar) e o nome Alpendre OS embaixo, com um brilho passando pelas
+ letras e a porta do Alpendre ao lado. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Alpendre no centro.
+ Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
+ criptografado. Aparece em Configurações do sistema > Tela de inicialização.
+
+Package: alpendre-teclado
+Version: 2026.12.23
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 20
+Depends: xkb-data, sed
+Filename: pool/comum/a/alpendre-teclado/alpendre-teclado_2026.12.23_all.deb
+Size: 2148
+MD5sum: 51f947e155ac3b1be102313f17050fde
+SHA1: 5e00b1de78404e4cf8fd53a8489977f890be8843
+SHA256: 48aef62521dde162b8d113f498899592a5248d430fd1c2c9153bc2b84744dd4c
+Section: utils
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: ª e º no teclado EUA internacional (Alpendre OS)
+ No layout "Inglês (EUA, intern., teclas mortas)", como no Mac, Alt da direita + 9
+ dá ª e Alt da direita + 0 dá º. No lugar ficavam as aspas simples curvas (‘ e ’).
+ O ajuste é refeito sozinho quando o pacote xkb-data é atualizado.
+
+Package: alpendre-release
+Version: 26.04
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg, pop-keyring
+Filename: pool/pop-resolute/a/alpendre-release/alpendre-release_26.04_all.deb
+Size: 14604
+MD5sum: 43ba72884ccc17e401e5b01a1350b4ac
+SHA1: 87cdfbd9e02b6fb6568f2c39b5a187f05f8331f5
+SHA256: f36528cb629463b5f5c1485c242873f6da9dc3ee7071c75e6fc22072fd0e3da4
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/alpendre-os-pop
+Description: identificação do Alpendre OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Alpendre OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
