@@ -262,3 +262,23 @@ Description: cantos arredondados e contorno colorido nas janelas (Alpendre OS)
  destaque na janela ativa.
  Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
 
+Package: alpendre-release
+Version: 26.10
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg
+Filename: pool/stonking/a/alpendre-release/alpendre-release_26.10_all.deb
+Size: 14580
+MD5sum: 124ec015c7f44b3ba839983027c43aad
+SHA1: c79adbcd0d65846af5c32494cf0abaa524955d64
+SHA256: 56cc2e25d3787328a2878dacb863da66a8e29c074e395a3b5b04f9aff49dddcf
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/alpendre-os-ubuntu
+Description: identificação do Alpendre OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Alpendre OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
