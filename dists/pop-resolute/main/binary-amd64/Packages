@@ -242,6 +242,43 @@ Description: identificação do Alpendre OS (nome e versão do sistema)
  do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: cosmic-greeter
+Version: 1.12.0~1797951859~26.04~55719f9+alpendre1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 35702
+Pre-Depends: greetd
+Depends: adduser, cosmic-comp, cosmic-greeter-daemon, cosmic-randr, dbus, debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.43), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 4.2), libpam0g (>= 0.99.7.1), libxkbcommon0 (>= 0.5.0)
+Recommends: xinit
+Suggests: libpam-fprintd
+Provides: x-display-manager
+Filename: pool/pop-resolute/c/cosmic-greeter/cosmic-greeter_1.12.0~1797951859~26.04~55719f9+alpendre1_amd64.deb
+Size: 13389690
+MD5sum: e735e9c8842251d0814e8d53f93ab857
+SHA1: 4764c614f1d0783c8d53ac546796e9838a11ed67
+SHA256: a361358e84175c38711c475e95a96ca269f105470206df11e57a9c0b3e429514
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/cosmic-greeter
+Description: Cosmic Greeter
+
+Package: cosmic-greeter-daemon
+Source: cosmic-greeter
+Version: 1.12.0~1797951859~26.04~55719f9+alpendre1
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 6529
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2)
+Filename: pool/pop-resolute/c/cosmic-greeter-daemon/cosmic-greeter-daemon_1.12.0~1797951859~26.04~55719f9+alpendre1_amd64.deb
+Size: 1927634
+MD5sum: 78008d6655f8e45f36de29eb744c64c6
+SHA1: 31f19505a7dd77cf7d8786d44e876c8d62f00a5b
+SHA256: 153fc231e2ecf6552540b378b3c3499c7bc685a26902053585e8e52cd1b204c9
+Section: admin
+Priority: optional
+Homepage: https://github.com/pop-os/cosmic-greeter
+Description: Cosmic Greeter daemon
+
 Package: distinst
 Version: 0.3.2~1795462566~26.04~19fa0d4+alpendre6
 Architecture: amd64
