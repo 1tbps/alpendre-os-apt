@@ -292,3 +292,57 @@ Priority: optional
 Homepage: https://github.com/pop-os/distinst
 Description: Distribution Installer Development Files
 
+Package: pop-installer
+Version: 0.0.1~1797848386~26.04~c6f0cc7+alpendre7
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 6273
+Depends: gparted, distinst-v2, pop-theme, libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgee-0.8-2 (>= 0.20.0), libglib2.0-0t64 (>= 2.80.0), libgnomekbd8 (>= 3.6.0), libgranite6 (>= 6.0.0), libgtk-3-0t64 (>= 3.21.6), libpangocairo-1.0-0 (>= 1.14.0), libpwquality1 (>= 1.1.0)
+Recommends: pop-installer-session
+Filename: pool/pop-resolute/p/pop-installer/pop-installer_0.0.1~1797848386~26.04~c6f0cc7+alpendre7_amd64.deb
+Size: 5291738
+MD5sum: ffadb333667c75c7b4d2ed2c88219b6d
+SHA1: 6af66bbaee41e7e6915e43102ca223ac93ec6957
+SHA256: 61560b3a8c29b0a05af7869275de403ae933146433a35fad90bcb0b921006551
+Section: utils
+Priority: extra
+Homepage: https://github.com/pop-os/installer
+Description: Distribution installer
+ Installs distros with ease, all installs are treated as OEM.
+
+Package: pop-installer-dracut
+Source: pop-installer
+Version: 0.0.1~1797848386~26.04~c6f0cc7+alpendre7
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 17
+Pre-Depends: cosmic-greeter, dracut
+Filename: pool/pop-resolute/p/pop-installer-dracut/pop-installer-dracut_0.0.1~1797848386~26.04~c6f0cc7+alpendre7_amd64.deb
+Size: 3258
+MD5sum: 37e74845307ca7aa271cd42e5ba71440
+SHA1: 039eab4d6015e8927a504c52a1db0a1279055e6d
+SHA256: c2a1ffa78f9bda7686a011a4992143f80aa9a18a04bd14b6dd1cab3c373f9f8a
+Section: utils
+Priority: extra
+Homepage: https://github.com/pop-os/installer
+Description: Autostart pop-installer in dracut
+ Autostart pop-installer when running in a live system with dracut
+
+Package: pop-installer-session
+Source: pop-installer
+Version: 0.0.1~1797848386~26.04~c6f0cc7+alpendre7
+Architecture: amd64
+Maintainer: Jeremy Soller <jeremy@system76.com>
+Installed-Size: 19
+Depends: pop-installer
+Filename: pool/pop-resolute/p/pop-installer-session/pop-installer-session_0.0.1~1797848386~26.04~c6f0cc7+alpendre7_amd64.deb
+Size: 2854
+MD5sum: b5bb9de02b18348bdab707bce19253c9
+SHA1: f858d82e7bb4d21e526093c7ae04d5376628a903
+SHA256: 4a418325170d521ac51bcf95e4f630d0c15f86f204ba075d6e189600ed428cf3
+Section: utils
+Priority: extra
+Homepage: https://github.com/pop-os/installer
+Description: Dedicated installer session
+ Launches pop-installer in a dedicated session.
+
