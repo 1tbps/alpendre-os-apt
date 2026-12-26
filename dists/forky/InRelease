@@ -1,0 +1,27 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Alpendre OS
+Label: Alpendre OS
+Suite: forky
+Codename: forky
+Version: 14
+Date: Sat, 26 Dec 2026 13:26:00 +0000
+Architectures: amd64 all
+Components: main
+Description: Alpendre OS base Debian testing (forky): pacotes próprios
+MD5Sum:
+ 280a81f74827277d928aaad22c3a5a98            12490 main/binary-amd64/Packages
+ 5821f4d938cae7461b266dea5ece8aa8             4760 main/binary-amd64/Packages.gz
+ d245119f876d90ed22d5010a358b9d73               90 main/binary-amd64/Release
+SHA256:
+ 42a4a40f0096f0b9ee1e697ecf7e1cee97cd60f7993d84521b19b8cb211e3cd0            12490 main/binary-amd64/Packages
+ eda9d7bf015a1a5cc3b9ae48875fd7e4e950f56d3782f53d1e903a3ecf3a0392             4760 main/binary-amd64/Packages.gz
+ 3d52af039e612182bb8b0e946aa8f186a553492eb47b2ecacef29d7d814201e5               90 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCay/AaAAKCRBN9zZ0pab8
+AAmGAP0ZJErE9VKsAqQPAtJdenCzM3tA3rEQ1w7slkOt3hsKLgEA8UCTDk6JNgcU
+uBU/jITC+me2tYwv67mq0Xfn6pbP2A0=
+=DjCf
+-----END PGP SIGNATURE-----
