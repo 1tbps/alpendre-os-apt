@@ -44,6 +44,29 @@ Description: aparência do Alpendre OS no Cinnamon (Linux Mint)
  numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
  e lixeira à vista).
 
+Package: alpendre-cinnamon-tema
+Version: 2026.12.28
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 120
+Depends: cinnamon, mint-themes, mint-y-icons, bibata-cursor-theme | mint-cursor-themes, python3, python3-pil, libglib2.0-bin, slick-greeter, alpendre-icones, alpendre-cursores
+Recommends: alpendre-papeis-de-parede, numlockx
+Filename: pool/comum/a/alpendre-cinnamon-tema/alpendre-cinnamon-tema_2026.12.28_all.deb
+Size: 15540
+MD5sum: 4471dbc7ece0dd7d453cd7facfc28dfb
+SHA1: f732c4b1fd4e0e74732479ed898b8faec6668eb8
+SHA256: 9ae5e9341e0d0259e7b654a64dfcb1cbdc46632673001936deb2ccb4203ee680
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no Cinnamon (Linux Mint)
+ Temas Alpendre Escuro (padrão) e Alpendre Claro, feitos no próprio computador a
+ partir dos temas Mint-Y com as cores do Alpendre: acompanham as atualizações do
+ Mint. Traz também a porta do Alpendre no botão do menu, os papéis de parede do
+ Alpendre em Configurações > Fundos de tela, a tela de login do Alpendre (teclado
+ numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
+ e lixeira à vista).
+
 Package: alpendre-corporativo
 Version: 2026.12.17
 Architecture: all
@@ -62,6 +85,25 @@ Description: Alpendre OS: ferramentas para rede de empresa (Active Directory)
  "Entrar no domínio" (winbind, com DNS ajustado sozinho na conexão) e "Pasta do
  scanner" (a impressora grava as digitalizações neste computador). O login pelo
  domínio e o servidor Samba ficam desligados até as ferramentas serem usadas.
+
+Package: alpendre-cursores
+Version: 2026.12.28
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 44584
+Filename: pool/comum/a/alpendre-cursores/alpendre-cursores_2026.12.28_all.deb
+Size: 2267976
+MD5sum: 572bd6baa86f3c44c5873282b3e1050e
+SHA1: 6167f02559b0008bc6fff931ce5b76d6a34fd151
+SHA256: d48ccefe51d891eb109daf3a928bcf4aa9d9ed2d4a56777faff2364f16779d1e
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: cursores do Alpendre OS
+ Cursores próprios do Alpendre OS em 3 estilos, que combinam com os temas de
+ pastas: Porta, Telhado e Arco. Cada estilo vem em 3 cores: Clara, Latão e
+ Noite. O padrão do sistema é o Alpendre Porta Clara; os outros são escolhidos
+ nas configurações de cursor (KDE, Cinnamon e COSMIC).
 
 Package: alpendre-digitacao
 Version: 0.4.0~dev6
@@ -145,6 +187,26 @@ Description: tema do menu do GRUB do Alpendre OS
  com o seu ícone na cor da marca (Windows, outras distribuições). Usado no menu
  do pendrive e, com dual boot, no do sistema instalado.
 
+Package: alpendre-icones
+Version: 2026.12.28
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 644
+Filename: pool/comum/a/alpendre-icones/alpendre-icones_2026.12.28_all.deb
+Size: 7032
+MD5sum: 1082eb2eb3d9b00e3a448f67afc6608a
+SHA1: a9a76084b7876361e9863e50e4d0ae1690c60843
+SHA256: 123df0dabe16b7c6457f17af89fa6818ef9fec10c1fe361eb18578b64e953f5a
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: ícones de pasta do Alpendre OS
+ As pastas do Alpendre OS em três estilos, para o usuário escolher: Porta (o padrão,
+ a porta do logo), Telhado (casa com alpendre) e Arco (liso e moderno). Cada estilo
+ tem a versão para temas claros e a para temas escuros. Os outros ícones vêm do
+ tema que o sistema já usa. Aparecem em Configurações do sistema > Ícones (KDE) e
+ em Configurações > Temas (Cinnamon).
+
 Package: alpendre-icones-extras
 Version: 2026.12.11
 Architecture: all
@@ -177,6 +239,29 @@ Size: 1025480
 MD5sum: 463b2d75425773289a91a450230237ea
 SHA1: 9eb2dea26e9a417928d761f5d97be77fbaef21aa
 SHA256: a459d4ab7730ca1552139d81de4344aa9150007abefda98bcdb86a164ed84ffc
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-kde-tema
+Version: 2026.12.28
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 1476
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores
+Recommends: alpendre-kwin-cantos, alpendre-kwin-botoes
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.28_all.deb
+Size: 1025496
+MD5sum: 920144d9d3b599ebbae2d2cc2d9cff2e
+SHA1: d451dd6bd25f8088b1df8f67929765764c743ce2
+SHA256: c4b327978bb798913c160478b2222500da872310430ba1fdaa3855d9de317180
 Section: kde
 Priority: optional
 Homepage: https://github.com/1tbps/alpendre-componentes
