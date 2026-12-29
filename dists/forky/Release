@@ -3,15 +3,15 @@ Label: Alpendre OS
 Suite: forky
 Codename: forky
 Version: 14
-Date: Tue, 29 Dec 2026 11:33:43 +0000
+Date: Tue, 29 Dec 2026 17:15:09 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Debian testing (forky): pacotes próprios
 MD5Sum:
- 2378239d3e7bd853d78138d87d850b04            42256 main/binary-amd64/Packages
- b5419b4fe08d503edcf78844bab15850             8688 main/binary-amd64/Packages.gz
+ 5596717d398074e287b383f565febd1c            43496 main/binary-amd64/Packages
+ 808a108a915b1e7f8727e34aadd6e73f             8823 main/binary-amd64/Packages.gz
  d245119f876d90ed22d5010a358b9d73               90 main/binary-amd64/Release
 SHA256:
- ff381633b89672453039ee6f9222ff095b4467ee1986bac6dd98b0421711777a            42256 main/binary-amd64/Packages
- 162a38b0dbf0946dbde63d87f07c58b12e0b378f35c18142c795900be5d7464f             8688 main/binary-amd64/Packages.gz
+ 22f2cae96156a871d8b6081201e23f8e88c1892088e00d6bf7d86b5f9eca796c            43496 main/binary-amd64/Packages
+ a007f690c96b0510705e7067aa314fa4ace56b0ba0f28691043a7b3189dcb6fc             8823 main/binary-amd64/Packages.gz
  3d52af039e612182bb8b0e946aa8f186a553492eb47b2ecacef29d7d814201e5               90 main/binary-amd64/Release

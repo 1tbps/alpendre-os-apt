@@ -3,15 +3,15 @@ Label: Alpendre OS
 Suite: mint-adrien
 Codename: mint-adrien
 Version: 27
-Date: Tue, 29 Dec 2026 11:33:44 +0000
+Date: Tue, 29 Dec 2026 17:15:09 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Linux Mint 27 (Cinnamon): pacotes próprios
 MD5Sum:
- e54ffe5d0c495b45d5c8cd95cb43e8d0            40441 main/binary-amd64/Packages
- 1d3355e6b913513d3fdb3f83cf455606             8108 main/binary-amd64/Packages.gz
+ a93e377e56a050298f76eae1ad4b8dd5            41681 main/binary-amd64/Packages
+ c191a067dc87ae7ead8a6460bd42d481             8243 main/binary-amd64/Packages.gz
  c6b09551faf5996b9a70823c31b7ef5f               96 main/binary-amd64/Release
 SHA256:
- 3ecc100270401c0e8e6060383ffb9d240507afd2c4c79b0705a92ed88fc34cc5            40441 main/binary-amd64/Packages
- 1bbad72687d5d502463c34ddc2d6f1b71dfbadc15575ac3efda1d7bebe3a9510             8108 main/binary-amd64/Packages.gz
+ 740a151b2e3ce8eb8ca8045a1eb33a6fc36c93273ff4f93ea72ecfd9a7050ddc            41681 main/binary-amd64/Packages
+ 756a9d169f14077ee5ad1b3a3c050ab1702f15da018be1d16a2bf0ca7174d4ea             8243 main/binary-amd64/Packages.gz
  b6a918578a5aa91733b25b59c1f2c46943572323d4da435fed5cc05767077a87               96 main/binary-amd64/Release

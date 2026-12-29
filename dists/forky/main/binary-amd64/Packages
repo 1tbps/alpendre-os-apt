@@ -528,6 +528,29 @@ Description: aparência do Alpendre OS no KDE Plasma
  tamanho em que estavam, inclusive depois do logoff.
 
 Package: alpendre-kde-tema
+Version: 2026.12.29.10
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 2772
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores
+Recommends: alpendre-kwin-cantos, alpendre-kwin-botoes
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.29.10_all.deb
+Size: 1039220
+MD5sum: 4f0bd1274e8b72fb5e275f9bf0afad7f
+SHA1: 8f84af9e9af492ea7af88c6d995b54df5d10097e
+SHA256: 4a7ff19c71d93082fcc80828c5369f6c1d3755266fb0f76c91f1eac98a1d2b16
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-kde-tema
 Version: 2026.12.29.2
 Architecture: all
 Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
