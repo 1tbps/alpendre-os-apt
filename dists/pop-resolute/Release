@@ -3,15 +3,15 @@ Label: Alpendre OS
 Suite: pop-resolute
 Codename: pop-resolute
 Version: 26.04
-Date: Tue, 29 Dec 2026 10:50:18 +0000
+Date: Tue, 29 Dec 2026 10:55:11 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Pop!_OS 26.04 (COSMIC): pacotes próprios
 MD5Sum:
- 475e030b32bdd71977dea574cd308271            39292 main/binary-amd64/Packages
- bff279c99f7715a901f0c204a1860f02             9199 main/binary-amd64/Packages.gz
+ a7d45575a0cf4972946825566af5621e            40530 main/binary-amd64/Packages
+ 3a211ea93e911885427b86933eb5cc65             9312 main/binary-amd64/Packages.gz
  51f6cb2c976613003a7eb94577c80092               97 main/binary-amd64/Release
 SHA256:
- 52dd70e2fe9bbfdf350f7d37f9f4a57f38f8be4b36c9af2cab317e4a17b9e09e            39292 main/binary-amd64/Packages
- ffd29af1b03406e070257ab51da514478eb691b283034922ed1b606973558d08             9199 main/binary-amd64/Packages.gz
+ 2a715edf757da5310fe52177fb67466e630d2dfc5b67911d5958aede6f8f0322            40530 main/binary-amd64/Packages
+ 5047231ae39d1e27078dc9d19f268dfbc94c421b03611147c2952f6c2a58c282             9312 main/binary-amd64/Packages.gz
  857387097ff8f7b7f1d2e0ca28625b7d3f92158c3a6629a9b00576301d66a895               97 main/binary-amd64/Release
