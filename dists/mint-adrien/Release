@@ -3,7 +3,7 @@ Label: Alpendre OS
 Suite: mint-adrien
 Codename: mint-adrien
 Version: 27
-Date: Tue, 29 Dec 2026 17:28:54 +0000
+Date: Tue, 29 Dec 2026 17:29:26 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Linux Mint 27 (Cinnamon): pacotes próprios

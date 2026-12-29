@@ -3,7 +3,7 @@ Label: Alpendre OS
 Suite: pop-resolute
 Codename: pop-resolute
 Version: 26.04
-Date: Tue, 29 Dec 2026 17:28:55 +0000
+Date: Tue, 29 Dec 2026 17:29:27 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Pop!_OS 26.04 (COSMIC): pacotes próprios

@@ -875,6 +875,26 @@ Description: cantos arredondados e contorno colorido nas janelas (Alpendre OS)
  destaque na janela ativa.
  Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
 
+Package: alpendre-kwin-vidro
+Version: 2026.12.29+kwin6.7.4-3
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 584
+Depends: kwin-wayland (= 4:6.7.4-3)
+Filename: pool/forky/a/alpendre-kwin-vidro/alpendre-kwin-vidro_2026.12.29+kwin6.7.4-3_amd64.deb
+Size: 129568
+MD5sum: b8028f6e9f2ce16843a532b2a9e241ac
+SHA1: 711650514b0b680e9ca89fe03aa1c57e491e804c
+SHA256: 4a451c6536c8d748a73ba34b84c3d321d336a51572d4169770da472acbdd7851
+Section: kde
+Priority: optional
+Homepage: https://github.com/xarblu/kwin-effects-better-blur-dx
+Description: efeito de vidro no painel e nos menus (Alpendre OS)
+ Efeito do KWin "Better Blur DX" (de Xarblu, taj_ny e colaboradores). Desfoca de
+ leve o que está atrás do painel e dos menus e curva a imagem nas bordas, como
+ vidro. Entra no lugar do desfoque comum do KWin.
+ Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
+
 Package: alpendre-release
 Version: 14~dev11
 Architecture: all
