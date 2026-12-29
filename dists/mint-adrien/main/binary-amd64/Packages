@@ -548,6 +548,29 @@ Description: aparência do Alpendre OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: alpendre-kde-tema
+Version: 2026.12.29.4
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 2196
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores
+Recommends: alpendre-kwin-cantos, alpendre-kwin-botoes
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.29.4_all.deb
+Size: 1033348
+MD5sum: 35370017653c08094e4655d60782d104
+SHA1: 03201ed974791c1a7f5d41689761e7bad61ad2c8
+SHA256: eb2a11e954786b5cc862d9ec3e5943d813df2a37184a96e88cb65e84125e0e8b
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: alpendre-oh-my-bash
 Version: 2026.12.11
 Architecture: all
