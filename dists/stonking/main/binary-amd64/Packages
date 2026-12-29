@@ -227,6 +227,28 @@ Description: ícones de pasta e do gerenciador de arquivos do Alpendre OS
  tema que o sistema já usa. Aparecem em Configurações do sistema > Ícones (KDE) e
  em Configurações > Temas (Cinnamon).
 
+Package: alpendre-icones
+Version: 2026.12.29.1
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 908
+Breaks: alpendre-kde-tema (<< 2026.12.29)
+Filename: pool/comum/a/alpendre-icones/alpendre-icones_2026.12.29.1_all.deb
+Size: 11108
+MD5sum: 142a3abb97007debcd688dbbc88ccccc
+SHA1: aaee0daf986edef79c3907ea67e8e9a976414c16
+SHA256: e2bbda30ee3aef5280e38396d9fb31709e27e72209fd81502563cb8143a4efc3
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: ícones do Alpendre OS (pastas e programas do sistema)
+ As pastas, o gerenciador de arquivos, a loja, o terminal e as configurações em
+ três estilos, para o usuário escolher: Porta (o padrão, a porta do logo), Telhado
+ (casa com alpendre) e Arco (liso e moderno). Cada estilo tem a versão para temas
+ claros e a para temas escuros. Os outros ícones vêm do tema que o sistema já usa.
+ Aparecem em Configurações do sistema > Ícones (KDE) e em Configurações > Temas
+ (Cinnamon).
+
 Package: alpendre-icones-extras
 Version: 2026.12.11
 Architecture: all
@@ -282,6 +304,29 @@ Size: 1025496
 MD5sum: 920144d9d3b599ebbae2d2cc2d9cff2e
 SHA1: d451dd6bd25f8088b1df8f67929765764c743ce2
 SHA256: c4b327978bb798913c160478b2222500da872310430ba1fdaa3855d9de317180
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-kde-tema
+Version: 2026.12.29
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 1480
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores
+Recommends: alpendre-kwin-cantos, alpendre-kwin-botoes
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.29_all.deb
+Size: 1026020
+MD5sum: 703338d0a315600a6dc6b52c7b7cab4a
+SHA1: 0ffbaf56aec429ba90fa8619bdfdea498c35b9bc
+SHA256: 6cd55618df43996426b390547094af97631f9d7494139345d76023c4c27d86a5
 Section: kde
 Priority: optional
 Homepage: https://github.com/1tbps/alpendre-componentes
