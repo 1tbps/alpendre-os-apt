@@ -390,6 +390,31 @@ Description: ícones do Alpendre OS (pastas e programas do sistema)
  ícones vêm do tema que o sistema já usa. Aparecem em Configurações do sistema >
  Ícones (KDE) e em Configurações > Temas (Cinnamon).
 
+Package: alpendre-icones
+Version: 2026.12.29.8
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 5204
+Breaks: alpendre-kde-tema (<< 2026.12.29.2)
+Filename: pool/comum/a/alpendre-icones/alpendre-icones_2026.12.29.8_all.deb
+Size: 30520
+MD5sum: 3c37dd1e6d4bc92b194d03116c2e5f1c
+SHA1: e90d9852a639c1b157f75a06539229f16c356307
+SHA256: 1088cbd8a6b8b1e707aeb11b047c785764f90083d9298763f4a06c28a698d5fa
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: ícones do Alpendre OS (pastas e programas do sistema)
+ As pastas, o gerenciador de arquivos, a loja, o terminal, as configurações, a
+ lixeira, o computador e os documentos do Office e do LibreOffice (texto,
+ planilha e apresentação) em quatro estilos, para o usuário escolher: Porta (o
+ padrão, a porta do logo), Porta Suave (sem contorno), Telhado (casa com
+ alpendre) e Arco (liso e moderno). No KDE, as pastas da Porta e da Porta Suave
+ seguem a cor de destaque do sistema.
+ Cada estilo tem a versão para temas claros e a para temas escuros. Os outros
+ ícones vêm do tema que o sistema já usa. Aparecem em Configurações do sistema >
+ Ícones (KDE) e em Configurações > Temas (Cinnamon).
+
 Package: alpendre-icones-extras
 Version: 2026.12.11
 Architecture: all
@@ -629,6 +654,29 @@ Size: 1033624
 MD5sum: fe7c953afeb91d41c51c57bce9f91062
 SHA1: 2ca608c5557ec562bbb64b2b3e205d182ac163c9
 SHA256: d2461ccc28c7fb81d34a1f8d351c83a83b4c9c00fa41c4b8f433ba1dda6fdd74
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-kde-tema
+Version: 2026.12.29.8
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 2768
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores
+Recommends: alpendre-kwin-cantos, alpendre-kwin-botoes
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.29.8_all.deb
+Size: 1037108
+MD5sum: b62576f891e3f5c4289272341fb55455
+SHA1: a8595a8a434cb93ef15ae044bd44598dd010963a
+SHA256: 65aa1ddf859d07dadc966fa69cd739fe4df4e9999c887ec9de0dbfe49bdd253c
 Section: kde
 Priority: optional
 Homepage: https://github.com/1tbps/alpendre-componentes
