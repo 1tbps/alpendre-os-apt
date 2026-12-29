@@ -551,6 +551,29 @@ Description: aparência do Alpendre OS no KDE Plasma
  tamanho em que estavam, inclusive depois do logoff.
 
 Package: alpendre-kde-tema
+Version: 2026.12.29.11
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 2812
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores
+Recommends: alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.29.11_all.deb
+Size: 1040064
+MD5sum: 0cc2357086b30ddd053accafef7ee5f0
+SHA1: 9475a7e66392e2055cbb5e156951571b59ac6b72
+SHA256: e0c28a1a9f0000bc1c43df39b354b9bf8418490999843d92e659c6942ab2f66b
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-kde-tema
 Version: 2026.12.29.2
 Architecture: all
 Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
@@ -850,6 +873,26 @@ Description: cantos arredondados e contorno colorido nas janelas (Alpendre OS)
  Efeito do KWin "Rounded Corners" (KDE-Rounded-Corners, de Matin Lotfaliei e
  colaboradores). Arredonda os cantos das janelas e desenha um contorno na cor de
  destaque na janela ativa.
+ Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
+
+Package: alpendre-kwin-vidro
+Version: 2026.12.29+kwin6.7.5-0ubuntu1
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 596
+Depends: kwin-wayland (= 4:6.7.5-0ubuntu1)
+Filename: pool/stonking/a/alpendre-kwin-vidro/alpendre-kwin-vidro_2026.12.29+kwin6.7.5-0ubuntu1_amd64.deb
+Size: 128132
+MD5sum: 649284af280c06ddfcc79ebf796e9e43
+SHA1: ea3f70a914ed8c4be556117dd0e8c4c3ef6dc89b
+SHA256: d7a715b593cbd6b645643b0c9989cd6231f7dbc5bb225fe8445d88e0c49215ea
+Section: kde
+Priority: optional
+Homepage: https://github.com/xarblu/kwin-effects-better-blur-dx
+Description: efeito de vidro no painel e nos menus (Alpendre OS)
+ Efeito do KWin "Better Blur DX" (de Xarblu, taj_ny e colaboradores). Desfoca de
+ leve o que está atrás do painel e dos menus e curva a imagem nas bordas, como
+ vidro. Entra no lugar do desfoque comum do KWin.
  Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
 
 Package: alpendre-release
