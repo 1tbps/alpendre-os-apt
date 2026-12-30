@@ -6,7 +6,7 @@ Label: Alpendre OS
 Suite: pop-resolute
 Codename: pop-resolute
 Version: 26.04
-Date: Wed, 30 Dec 2026 12:13:12 +0000
+Date: Wed, 30 Dec 2026 12:13:43 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Pop!_OS 26.04 (COSMIC): pacotes próprios
@@ -20,8 +20,8 @@ SHA256:
  857387097ff8f7b7f1d2e0ca28625b7d3f92158c3a6629a9b00576301d66a895               97 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazT1WAAKCRBN9zZ0pab8
-APySAP9yFCiHT3WZcpqashobnGbQrIYa2ivy7vrPQ02foeU1ZgD+OBv4U+YG4Apy
-C2v7hdYZUpTjQ/Rdl6Eh618DGrF4nwU=
-=pqNr
+iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazT1dwAKCRBN9zZ0pab8
+ANtwAP4ijILwwnFujE22Da66UtFBIoZQC8tIg/itEMaNgLs2NgEA1Lf0cUqsgiCv
+4zJsSwPlh+RKsfSrgEkQV8Z6RJQs8AQ=
+=2yuz
 -----END PGP SIGNATURE-----
