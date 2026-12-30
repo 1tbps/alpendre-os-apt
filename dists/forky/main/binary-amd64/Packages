@@ -841,6 +841,24 @@ Description: papéis de parede do Alpendre OS
  o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
  este pacote, e aparecem sozinhos em Configurações > Papel de parede.
 
+Package: alpendre-papeis-de-parede
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 34796
+Filename: pool/comum/a/alpendre-papeis-de-parede/alpendre-papeis-de-parede_2026.12.30_all.deb
+Size: 35244512
+MD5sum: 27f2b0191084dc4c234457c4ee85f19d
+SHA1: 6a3458c40039d55f19b75bc7861f46d3b3942fd9
+SHA256: f1e18ed77b0e904bef8063c575cdbe749976f61bce1b3e3773969f09c13d6108
+Section: graphics
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: papéis de parede do Alpendre OS
+ Os papéis de parede do Alpendre OS (Colina ensolarada, Aurora, Oceano...) para
+ o KDE Plasma. Papéis novos chegam pelas atualizações do sistema, junto com
+ este pacote, e aparecem sozinhos em Configurações > Papel de parede.
+
 Package: alpendre-plymouth
 Version: 2026.12.20.1
 Architecture: all
