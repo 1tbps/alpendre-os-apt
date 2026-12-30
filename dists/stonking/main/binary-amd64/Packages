@@ -803,6 +803,29 @@ Description: aparência do Alpendre OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: alpendre-kde-tema
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 3196
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores, xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.30_all.deb
+Size: 1342300
+MD5sum: f9fd5dee9ebd7ab59cc275acab7900f3
+SHA1: 412a6d94b9ed32e06cf8b6d33fa352bdf948b1cd
+SHA256: f8edc6677232a85175f104ca032a5eda50aab5193d06d00c1865e00aaa7b2f03
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: alpendre-oh-my-bash
 Version: 2026.12.11
 Architecture: all
@@ -880,6 +903,29 @@ Description: tela de inicialização do Alpendre OS (Plymouth)
  Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
  criptografado. Aparece em Configurações do sistema > Tela de inicialização.
 
+Package: alpendre-plymouth
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 772
+Depends: plymouth, plymouth-label, plymouth-theme-spinner | plymouth-themes, fonts-noto-core
+Filename: pool/comum/a/alpendre-plymouth/alpendre-plymouth_2026.12.30_all.deb
+Size: 326052
+MD5sum: 2b6aa745edf37e995838f4e69e07b10b
+SHA1: 81b871679aba29ce834c1d4dc3b06e542e557c72
+SHA256: d4a4bf017f4745103db07d4c1390b534ab34c76e77b2c420b336e782fde98455
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: tela de inicialização do Alpendre OS (Plymouth)
+ Fundo preto com o logo do fabricante do computador no centro (o mesmo que a BIOS mostra, lido da
+ tabela BGRT do UEFI, sem a tela piscar) e o nome Alpendre OS embaixo, com um brilho passando pelas
+ letras e a porta do Alpendre ao lado. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Alpendre no centro.
+ Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
+ criptografado. Em Configurações do sistema >
+ Tela de inicialização (KDE) só ele aparece: os temas que vêm do sistema saem da lista, mas continuam
+ instalados, porque o Plymouth usa alguns como reserva.
+
 Package: alpendre-sem-breeze
 Version: 2026.12.29
 Architecture: all
@@ -920,6 +966,26 @@ Description: ª e º no teclado EUA internacional (Alpendre OS)
  dá ª e Alt da direita + 0 dá º. No lugar ficavam as aspas simples curvas (‘ e ’).
  O ajuste é refeito sozinho quando o pacote xkb-data é atualizado.
 
+Package: alpendre-estilo-aplicativo
+Version: 2026.12.30
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 128
+Depends: kde-style-breeze, libqt6widgets6 (>= 6.11)
+Filename: pool/stonking/a/alpendre-estilo-aplicativo/alpendre-estilo-aplicativo_2026.12.30_amd64.deb
+Size: 24000
+MD5sum: 698d9deee53a7c20fa471b933765b3d9
+SHA1: f9fe2d40df22ce7025150b4404638f93c1b4e8c6
+SHA256: 72528f8f3fc1e570a801c9fb922e6246b9922d1bd16e2d99d966beb14abf80af
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: estilo de aplicativo do Alpendre OS no KDE
+ Botões, abas, caixas de marcar e barras com o desenho do Alpendre, em
+ Configurações do sistema > Cores e temas > Estilo do aplicativo. Segue as
+ cores e a cor de destaque do KDE; o que não tem desenho próprio sai como no
+ Breeze.
+
 Package: alpendre-kwin-botoes
 Version: 2026.12.24+kwin6.7.5-0ubuntu1
 Architecture: amd64
@@ -936,6 +1002,26 @@ Priority: optional
 Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
 Description: botões redondos estilo macOS nas janelas (Alpendre OS)
  Decoração de janelas "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
+ baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
+ esquema de cores do Alpendre.
+ Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
+
+Package: alpendre-kwin-botoes
+Version: 2026.12.30+kwin6.7.5-0ubuntu1
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 968
+Depends: kwin-wayland (= 4:6.7.5-0ubuntu1)
+Filename: pool/stonking/a/alpendre-kwin-botoes/alpendre-kwin-botoes_2026.12.30+kwin6.7.5-0ubuntu1_amd64.deb
+Size: 172040
+MD5sum: 08339401bb07a678633ff6cdcbb1f61e
+SHA1: 1aed5acc953b93716eb21a1b016dd96373e355f2
+SHA256: f05ce7bbdc2a83ddc3c9af0d754ca4816f646fdf182e5f4ddafcf5602720031f
+Section: kde
+Priority: optional
+Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
+Description: botões redondos estilo macOS nas janelas (Alpendre OS)
+ Decoração de janelas Alpendre, feita com o "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
  baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
  esquema de cores do Alpendre.
  Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).

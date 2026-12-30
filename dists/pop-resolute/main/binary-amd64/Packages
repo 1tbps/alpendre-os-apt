@@ -803,6 +803,29 @@ Description: aparência do Alpendre OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: alpendre-kde-tema
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 3196
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, bibata-cursor-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores, xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.30_all.deb
+Size: 1342300
+MD5sum: f9fd5dee9ebd7ab59cc275acab7900f3
+SHA1: 412a6d94b9ed32e06cf8b6d33fa352bdf948b1cd
+SHA256: f8edc6677232a85175f104ca032a5eda50aab5193d06d00c1865e00aaa7b2f03
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: alpendre-oh-my-bash
 Version: 2026.12.11
 Architecture: all
@@ -879,6 +902,29 @@ Description: tela de inicialização do Alpendre OS (Plymouth)
  letras e a porta do Alpendre ao lado. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Alpendre no centro.
  Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
  criptografado. Aparece em Configurações do sistema > Tela de inicialização.
+
+Package: alpendre-plymouth
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 772
+Depends: plymouth, plymouth-label, plymouth-theme-spinner | plymouth-themes, fonts-noto-core
+Filename: pool/comum/a/alpendre-plymouth/alpendre-plymouth_2026.12.30_all.deb
+Size: 326052
+MD5sum: 2b6aa745edf37e995838f4e69e07b10b
+SHA1: 81b871679aba29ce834c1d4dc3b06e542e557c72
+SHA256: d4a4bf017f4745103db07d4c1390b534ab34c76e77b2c420b336e782fde98455
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: tela de inicialização do Alpendre OS (Plymouth)
+ Fundo preto com o logo do fabricante do computador no centro (o mesmo que a BIOS mostra, lido da
+ tabela BGRT do UEFI, sem a tela piscar) e o nome Alpendre OS embaixo, com um brilho passando pelas
+ letras e a porta do Alpendre ao lado. Sem logo do fabricante (máquina virtual, PC montado), aparece a porta do Alpendre no centro.
+ Mostra a barra de progresso da verificação do pendrive e pede a senha do disco quando ele é
+ criptografado. Em Configurações do sistema >
+ Tela de inicialização (KDE) só ele aparece: os temas que vêm do sistema saem da lista, mas continuam
+ instalados, porque o Plymouth usa alguns como reserva.
 
 Package: alpendre-sem-breeze
 Version: 2026.12.29
