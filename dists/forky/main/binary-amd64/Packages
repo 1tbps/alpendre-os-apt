@@ -67,6 +67,29 @@ Description: aparência do Alpendre OS no Cinnamon (Linux Mint)
  numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
  e lixeira à vista).
 
+Package: alpendre-cinnamon-tema
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 120
+Depends: cinnamon, mint-themes, mint-y-icons, bibata-cursor-theme | mint-cursor-themes, python3, python3-pil, libglib2.0-bin, slick-greeter, alpendre-icones, alpendre-cursores (>= 2026.12.30)
+Recommends: alpendre-papeis-de-parede, numlockx
+Filename: pool/comum/a/alpendre-cinnamon-tema/alpendre-cinnamon-tema_2026.12.30_all.deb
+Size: 15548
+MD5sum: b76d940fb449bd3eab62a997f9dda964
+SHA1: 73b9c952bea08334ed3a84a31ac686b51d37a945
+SHA256: fcb8086420acdf6d559d87a2f82a487072909045e7b141c1f208b73f651ebd39
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no Cinnamon (Linux Mint)
+ Temas Alpendre Escuro (padrão) e Alpendre Claro, feitos no próprio computador a
+ partir dos temas Mint-Y com as cores do Alpendre: acompanham as atualizações do
+ Mint. Traz também a porta do Alpendre no botão do menu, os papéis de parede do
+ Alpendre em Configurações > Fundos de tela, a tela de login do Alpendre (teclado
+ numérico ligado) e os padrões da área de trabalho (computador, pasta pessoal
+ e lixeira à vista).
+
 Package: alpendre-corporativo
 Version: 2026.12.17
 Architecture: all
@@ -104,6 +127,26 @@ Description: cursores do Alpendre OS
  pastas: Porta, Telhado e Arco. Cada estilo vem em 3 cores: Clara, Latão e
  Noite. O padrão do sistema é o Alpendre Porta Clara; os outros são escolhidos
  nas configurações de cursor (KDE, Cinnamon e COSMIC).
+
+Package: alpendre-cursores
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 59440
+Breaks: alpendre-kde-tema (<< 2026.12.30.1), alpendre-cinnamon-tema (<< 2026.12.30)
+Filename: pool/comum/a/alpendre-cursores/alpendre-cursores_2026.12.30_all.deb
+Size: 5566520
+MD5sum: ac24c0d0140f74d5ac7238116fab9c03
+SHA1: 8faa77becc03ad8da3591fa5d50441cc06301532
+SHA256: ec8e3b10e9f595ab0b940297a374981b56c1a3ad4febe5d1c4a667d3d9ea7272
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: cursores do Alpendre OS
+ Cursores próprios do Alpendre OS, com volume: Madeira, Tesouro, Sóbrio (Claro e
+ Escuro) e Gelatina, em 8 cores. O Alpendre Claro vem com o Sóbrio Claro e o
+ Alpendre Escuro com o Sóbrio Escuro; os outros são escolhidos nas configurações
+ de cursor (KDE, Cinnamon e COSMIC).
 
 Package: alpendre-digitacao
 Version: 0.4.0~dev6
@@ -815,6 +858,29 @@ Size: 1342300
 MD5sum: f9fd5dee9ebd7ab59cc275acab7900f3
 SHA1: 412a6d94b9ed32e06cf8b6d33fa352bdf948b1cd
 SHA256: f8edc6677232a85175f104ca032a5eda50aab5193d06d00c1865e00aaa7b2f03
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-kde-tema
+Version: 2026.12.30.1
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 3196
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores (>= 2026.12.30), xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.30.1_all.deb
+Size: 1342640
+MD5sum: 5c0baacda514111e5ebc1f80f018fef3
+SHA1: a1138995f1c407cf7ad992f5ad4e8a37bd5b6284
+SHA256: e18d792ee89145e6a4ee0b46116261b34476ec8967cb55b3e8da291850f5f716
 Section: kde
 Priority: optional
 Homepage: https://github.com/1tbps/alpendre-componentes
