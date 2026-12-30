@@ -165,6 +165,23 @@ Priority: optional
 Description: Alpendre Digitação: curso de digitação em português
  Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
 
+Package: alpendre-digitacao
+Version: 0.4.0~dev7
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 14808
+Depends: python3, python3-pyqt6, python3-pyqt6.qtmultimedia, fonts-noto-core, fonts-noto-mono
+Recommends: breeze-icon-theme, pipewire-bin | pulseaudio-utils | alsa-utils
+Filename: pool/comum/a/alpendre-digitacao/alpendre-digitacao_0.4.0~dev7_all.deb
+Size: 14284176
+MD5sum: b01a2f361552f282a3d069c502f92b71
+SHA1: ee873afb9fa5a700c917f0a0b83e042b33356326
+SHA256: 22d60fabac35ecfb4e1be5ccb33d30dbd926a152388d0f0a5e48f03fe56344cc
+Section: education
+Priority: optional
+Description: Alpendre Digitação: curso de digitação em português
+ Lições, teste de velocidade e jogos para aprender a digitar (Python + Qt 6).
+
 Package: alpendre-etiqueta
 Version: 2026.12.23
 Architecture: all
@@ -904,6 +921,29 @@ Size: 1342740
 MD5sum: 8e3a445cfa99cfa0a595a9a3edbd3ce6
 SHA1: 3939e5722fb1508649144d147921b3171fe0103b
 SHA256: e6f83aaa2b9098a510586e153d52d1031000b12c3f23e91544e62638ae8dc1dc
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
+Package: alpendre-kde-tema
+Version: 2026.12.30.3
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 3212
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores (>= 2026.12.30), xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.30.3_all.deb
+Size: 1343016
+MD5sum: a7fb639fa248c79bf9e3c86705bae9f2
+SHA1: 9960a44dc0bb326ba2fcc03f237e58f182b836a6
+SHA256: 5c3167495e40ed16016d58388f202616f21cb3dee9d589ad5f54a89b600b7d03
 Section: kde
 Priority: optional
 Homepage: https://github.com/1tbps/alpendre-componentes
