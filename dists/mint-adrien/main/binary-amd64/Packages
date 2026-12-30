@@ -892,6 +892,29 @@ Description: aparência do Alpendre OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: alpendre-kde-tema
+Version: 2026.12.30.2
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 3196
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores (>= 2026.12.30), xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.30.2_all.deb
+Size: 1342740
+MD5sum: 8e3a445cfa99cfa0a595a9a3edbd3ce6
+SHA1: 3939e5722fb1508649144d147921b3171fe0103b
+SHA256: e6f83aaa2b9098a510586e153d52d1031000b12c3f23e91544e62638ae8dc1dc
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: alpendre-oh-my-bash
 Version: 2026.12.11
 Architecture: all
@@ -1012,6 +1035,27 @@ Description: ícones do Alpendre no lugar do tema de ícones Breeze
  O KDE exige o pacote breeze-icon-theme. Este ocupa o lugar dele, para o Breeze
  sair sem levar o KDE junto. Traz só os ícones da bandeja, copiados do Breeze
  (LGPL-3+). Para voltar atrás: apt install breeze-icon-theme.
+
+Package: alpendre-sem-breeze
+Version: 2026.12.30
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 1140
+Conflicts: breeze-icon-theme, kf6-breeze-icon-theme
+Replaces: breeze-icon-theme, kf6-breeze-icon-theme
+Provides: breeze-icon-theme (= 4:99), kf6-breeze-icon-theme (= 4:99)
+Filename: pool/comum/a/alpendre-sem-breeze/alpendre-sem-breeze_2026.12.30_all.deb
+Size: 1122264
+MD5sum: a45e1133d7883ab4c38d98c1dd16c09a
+SHA1: b7b2f84e5af8f2872061f6c43501297ab0d73d05
+SHA256: a6a121cc6f8876fd60d366bcde0504ef07d0e47d48d6d4a7e51ca4d63e2e3c83
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: ícones do Alpendre no lugar do tema de ícones Breeze
+ O KDE exige o pacote breeze-icon-theme. Este ocupa o lugar dele, para o Breeze
+ sair sem levar o KDE junto. Traz só os ícones da bandeja e os que completam os
+ nossos, copiados do Breeze (LGPL-3+). Para voltar atrás: apt install breeze-icon-theme.
 
 Package: alpendre-teclado
 Version: 2026.12.23
