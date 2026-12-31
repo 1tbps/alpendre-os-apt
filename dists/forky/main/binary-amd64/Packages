@@ -1907,3 +1907,23 @@ Description: identificação do Alpendre OS (nome e versão do sistema)
  do Debian não devolvem o nome "Debian" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: alpendre-release
+Version: 14~dev18
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 136
+Depends: base-files, gpg
+Filename: pool/forky/a/alpendre-release/alpendre-release_14~dev18_all.deb
+Size: 21164
+MD5sum: f79b07f036bd7dcc7431f1bf02aab2ad
+SHA1: d9d877f3d012184ff500d618398e363130dd15d0
+SHA256: 97df43f70623cae9c2e321a2870b4b2c0fb09b00996a47a1cf9d71831990a604
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/alpendre-os-debian
+Description: identificação do Alpendre OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Debian pelos do
+ Alpendre OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Debian não devolvem o nome "Debian" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
