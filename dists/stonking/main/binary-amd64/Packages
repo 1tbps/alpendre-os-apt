@@ -955,6 +955,29 @@ Description: aparência do Alpendre OS no KDE Plasma
  desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
  tamanho em que estavam, inclusive depois do logoff.
 
+Package: alpendre-kde-tema
+Version: 2026.12.31
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 3216
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores (>= 2026.12.30), xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.31_all.deb
+Size: 1343252
+MD5sum: affd2e88207e667db900c8dc98f3d180
+SHA1: 3dccad42f93923b88b6b7d02427be6ffc026c3ea
+SHA256: 61412344919c201614ded0d449e0953518bec0ef1269021ccac72b9a8461d462
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+
 Package: alpendre-oh-my-bash
 Version: 2026.12.11
 Architecture: all
@@ -1127,6 +1150,26 @@ Size: 24000
 MD5sum: 698d9deee53a7c20fa471b933765b3d9
 SHA1: f9fe2d40df22ce7025150b4404638f93c1b4e8c6
 SHA256: 72528f8f3fc1e570a801c9fb922e6246b9922d1bd16e2d99d966beb14abf80af
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: estilo de aplicativo do Alpendre OS no KDE
+ Botões, abas, caixas de marcar e barras com o desenho do Alpendre, em
+ Configurações do sistema > Cores e temas > Estilo do aplicativo. Segue as
+ cores e a cor de destaque do KDE; o que não tem desenho próprio sai como no
+ Breeze.
+
+Package: alpendre-estilo-aplicativo
+Version: 2026.12.30.1
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 140
+Depends: kde-style-breeze, libqt6widgets6 (>= 6.11)
+Filename: pool/stonking/a/alpendre-estilo-aplicativo/alpendre-estilo-aplicativo_2026.12.30.1_amd64.deb
+Size: 24168
+MD5sum: 4ec535a297176e199e6782928ae36d6f
+SHA1: 0cf305c0062e6f6cc7416f93388ced2ffdbb8ea0
+SHA256: d79d3fa13dc0d54c7e4dc3eac7bbe5afe03e5b42f183896753ff8d6ef3876c2f
 Section: kde
 Priority: optional
 Homepage: https://github.com/1tbps/alpendre-componentes

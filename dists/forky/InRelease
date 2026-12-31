@@ -6,22 +6,22 @@ Label: Alpendre OS
 Suite: forky
 Codename: forky
 Version: 14
-Date: Wed, 30 Dec 2026 23:58:39 +0000
+Date: Thu, 31 Dec 2026 02:29:06 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Debian testing (forky): pacotes próprios
 MD5Sum:
- 6146675828c1634a064b46b8ff0b259d            63969 main/binary-amd64/Packages
- f2deacf67737364881f45ba7f118c41a            11753 main/binary-amd64/Packages.gz
+ 773300dbfb1dc25d6126a67be5fa3e6b            65278 main/binary-amd64/Packages
+ bee986b77a9c9b141ad06d48dd1d3edb            11866 main/binary-amd64/Packages.gz
  d245119f876d90ed22d5010a358b9d73               90 main/binary-amd64/Release
 SHA256:
- fe334ff7af60d2886ce187000501e7d77f0892fb4dcca3eca029bf3757c25a89            63969 main/binary-amd64/Packages
- b3f3f3a2ed639f1d7b213a2a33648d3a7faa1476d996f82c61830b208202bcfb            11753 main/binary-amd64/Packages.gz
+ c5515c1d63dbf8f76f1753b96c1fdd8d89c9b87081cf00f348f343cd079e3383            65278 main/binary-amd64/Packages
+ 65b6652b34962a6bc33b3424c8456ffa1893c981104462d78c9accaca1f5a380            11866 main/binary-amd64/Packages.gz
  3d52af039e612182bb8b0e946aa8f186a553492eb47b2ecacef29d7d814201e5               90 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazWarwAKCRBN9zZ0pab8
-AC85AQDvyA2CYhYwTJf39dSPKrhu3DEdFm2+QEOO1ee6dnY+agEAwbrdG3p4g6SH
-MlGVwjYzpddnRRAvl26FHa4Ram745QI=
-=N2zg
+iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazW98gAKCRBN9zZ0pab8
+ADqyAQC/URX+0uXCrJDDCNJbWROlJ5qumrSdi5QyYXpQSViaSgD/RTHXuUUELKz8
+YCW3M+j9LQ3pPNCTJF4A/q7x8RAswgk=
+=iWF0
 -----END PGP SIGNATURE-----

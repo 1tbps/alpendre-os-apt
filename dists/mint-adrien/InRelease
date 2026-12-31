@@ -6,22 +6,22 @@ Label: Alpendre OS
 Suite: mint-adrien
 Codename: mint-adrien
 Version: 27
-Date: Wed, 30 Dec 2026 23:58:40 +0000
+Date: Thu, 31 Dec 2026 02:29:08 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Linux Mint 27 (Cinnamon): pacotes próprios
 MD5Sum:
- f918491b2a9aaf86228c1449573fca16            57708 main/binary-amd64/Packages
- 1bc80955c06418cf9b00007d22355ce8            10312 main/binary-amd64/Packages.gz
+ cbe253844d35af3aa1fa5d048cdfaeda            59017 main/binary-amd64/Packages
+ 96181e3f2372aea201d75754a76d6e7e            10423 main/binary-amd64/Packages.gz
  c6b09551faf5996b9a70823c31b7ef5f               96 main/binary-amd64/Release
 SHA256:
- 7d4721a0fc11b98b486500b9966631eca8babc5b482ec0865a1779d9030452b6            57708 main/binary-amd64/Packages
- fc6910fdd62e2590d21f8588a95dd7fc14312474aad2f301040e88e555e2fc5e            10312 main/binary-amd64/Packages.gz
+ 5da5dc3c457e04b6f6772036d96a30a3d4d16d0627c3363f004e98b4375df399            59017 main/binary-amd64/Packages
+ 7ee11ad23bb7425042f83d959976cad8f26ae70463f6a5a4a75a6f4e32a71d96            10423 main/binary-amd64/Packages.gz
  b6a918578a5aa91733b25b59c1f2c46943572323d4da435fed5cc05767077a87               96 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazWasAAKCRBN9zZ0pab8
-AH6/AP0dIofR0XJNxMskx4DrZf1IBryhxqyz9RQAVlWjDpW/eQD+MAn7Qmp87INy
-XGnBJXhox7BvR6KtyFJXIkugd7B32As=
-=MVE5
+iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazW99AAKCRBN9zZ0pab8
+ALv3APoDxifuiMRS/o1hkxCG2q7AKl8XBLtXWamaiPBHhC8V0AD5AbGEzWCAPNql
+7IWjubWrygaRmHZ/eDRAXCjMFOIrmQo=
+=EMvk
 -----END PGP SIGNATURE-----
