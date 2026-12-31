@@ -3,15 +3,15 @@ Label: Alpendre OS
 Suite: stonking
 Codename: stonking
 Version: 26.10
-Date: Thu, 31 Dec 2026 16:49:56 +0000
+Date: Thu, 31 Dec 2026 18:25:52 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Ubuntu 26.10: pacotes próprios
 MD5Sum:
- 3d93d0296985614adeeb241c58f4ad97            84345 main/binary-amd64/Packages
- ecf2347a6ffb6e960905a381be56ab86            13733 main/binary-amd64/Packages.gz
+ 877386469a0dcca29113c52e7af09e34            86838 main/binary-amd64/Packages
+ 14d5fe0fa03106ddcedfab8a7836681f            13959 main/binary-amd64/Packages.gz
  6bcde697c1480adad17960dc244d91e2               93 main/binary-amd64/Release
 SHA256:
- 4e16c8f8a86ed90b0ced8196473aa75b179bbb2efa5e29712581b0f75a27fd6f            84345 main/binary-amd64/Packages
- 6035fcf66b6d9dfa5d4f1fa9d7a6f87eca687bef6402135d2a54ba28decc8eca            13733 main/binary-amd64/Packages.gz
+ c3f06e98d4a90f055251d7381845fc144ce4c7218857bb4b1668866b12734bd8            86838 main/binary-amd64/Packages
+ b3d67abae2df7bcdd6e8a59025eb395034a690900639cf5046f8b6318ea13b8d            13959 main/binary-amd64/Packages.gz
  5724cf52b62cb609fe6b9ca71e76bef3c2a51bf758635acf31ba320d0a5823c4               93 main/binary-amd64/Release

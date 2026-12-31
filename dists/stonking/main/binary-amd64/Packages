@@ -1052,6 +1052,32 @@ Description: aparência do Alpendre OS no KDE Plasma
  tamanho em que estavam, inclusive depois do logoff.
 
 Package: alpendre-kde-tema
+Version: 2026.12.31.10
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 4340
+Depends: plasma-desktop, qml6-module-qtcore, breeze, elementary-xfce-icon-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores (>= 2026.12.30), xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.31.10_all.deb
+Size: 2368340
+MD5sum: 0e7ca3d47c545891ec6e58362be6f541
+SHA1: ed480042870f12e6d9f30d75895cae075a7685a5
+SHA256: d3e88b32f544bc7564dd403a94f0e05ddf07848aa525941feedcbb91b87136ce
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), avatares do Alpendre no lugar dos do KDE, um deles
+ sorteado para a conta nova que não escolheu foto, menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas voltam na posição e no
+ tamanho em que estavam, inclusive depois do logoff.
+ Nos HDs mecânicos (SATA), liga a fila BFQ do disco, que abre os programas mais
+ rápido com o disco ocupado.
+
+Package: alpendre-kde-tema
 Version: 2026.12.31.2
 Architecture: all
 Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
@@ -1503,6 +1529,26 @@ Size: 175192
 MD5sum: c67308e2e4e3aa26ab4d19dfd17c8951
 SHA1: 38b4288ea94704f1919f7366baed78265b0da38f
 SHA256: ca7b207a2a9bc2c4694e11aa925686764c0fe487c92b68e55b8395aa3208f767
+Section: kde
+Priority: optional
+Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
+Description: botões redondos estilo macOS nas janelas (Alpendre OS)
+ Decoração de janelas Alpendre, feita com o "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
+ baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
+ esquema de cores do Alpendre.
+ Compilado para o KWin 4:6.7.5-0ubuntu1 (precisa ser recompilado a cada versão do Plasma).
+
+Package: alpendre-kwin-botoes
+Version: 2026.12.31.1+kwin6.7.5-0ubuntu1
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 996
+Depends: kwin-wayland (= 4:6.7.5-0ubuntu1)
+Filename: pool/stonking/a/alpendre-kwin-botoes/alpendre-kwin-botoes_2026.12.31.1+kwin6.7.5-0ubuntu1_amd64.deb
+Size: 175684
+MD5sum: 1081f8150cd85e6cce688b11ca72e2da
+SHA1: 2886ba96ac2e4a6085fcc98172fd59d0a1f28121
+SHA256: b037cd4104cf4453ac01704b6cf9fe5de19403f77289141230a8759d1f74cee1
 Section: kde
 Priority: optional
 Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
