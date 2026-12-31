@@ -1230,3 +1230,23 @@ Description: identificação do Alpendre OS (nome e versão do sistema)
  do Mint não devolvem o nome "Linux Mint" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: alpendre-release
+Version: 27~dev2
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg
+Filename: pool/mint-adrien/a/alpendre-release/alpendre-release_27~dev2_all.deb
+Size: 15324
+MD5sum: 0a7acd59fb2519e1baf2fa155bf5d3e5
+SHA1: 60b56ac37a8a1de61f486f6c26fc9c18bec07d3c
+SHA256: 236f9e33e9702c7eb65328e3dd1bcf3e9a759798700d0cb1dff1e007686517a8
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/alpendre-os-mint
+Description: identificação do Alpendre OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Linux Mint pelos do
+ Alpendre OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Mint não devolvem o nome "Linux Mint" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
