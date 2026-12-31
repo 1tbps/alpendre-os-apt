@@ -1646,6 +1646,27 @@ Description: estilo de aplicativo do Alpendre OS no KDE
  cores e a cor de destaque do KDE; o que não tem desenho próprio sai como no
  Breeze.
 
+Package: alpendre-estilo-aplicativo
+Version: 2026.12.31
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 156
+Depends: kde-style-breeze, libqt6widgets6 (>= 6.11), libkf6windowsystem6 (>= 6.29)
+Recommends: alpendre-kwin-vidro
+Filename: pool/stonking/a/alpendre-estilo-aplicativo/alpendre-estilo-aplicativo_2026.12.31_amd64.deb
+Size: 27952
+MD5sum: 794bc3422c158916029086fc8fbe6d20
+SHA1: b4bbe3008b5b986829562c0e6e3fe8f1f6df12a0
+SHA256: db6ccaa346217b108e9ee9e24944474ad41b0d75d64a914d81c21be85d176ec8
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: estilo de aplicativo do Alpendre OS no KDE
+ Botões, abas, caixas de marcar e barras com o desenho do Alpendre, em
+ Configurações do sistema > Cores e temas > Estilo do aplicativo. Segue as
+ cores e a cor de destaque do KDE; o que não tem desenho próprio sai como no
+ Breeze.
+
 Package: alpendre-kwin-botoes
 Version: 2026.12.24+kwin6.7.5-0ubuntu1
 Architecture: amd64
