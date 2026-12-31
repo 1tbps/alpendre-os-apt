@@ -148,6 +148,26 @@ Description: cursores do Alpendre OS
  Alpendre Escuro com o Sóbrio Escuro; os outros são escolhidos nas configurações
  de cursor (KDE, Cinnamon e COSMIC).
 
+Package: alpendre-cursores
+Version: 2026.12.31
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 59440
+Breaks: alpendre-kde-tema (<< 2026.12.30.1), alpendre-cinnamon-tema (<< 2026.12.30)
+Filename: pool/comum/a/alpendre-cursores/alpendre-cursores_2026.12.31_all.deb
+Size: 5566680
+MD5sum: 4e18dff8f3fa9cc905bec00d0d2a74b4
+SHA1: b75319a61bf8c83116440e0498fab6e9fe438feb
+SHA256: 518ce5a041024eec37a241044d21f5c16fe2fdefbd595ac0c8d69e73b5213521
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: cursores do Alpendre OS
+ Cursores próprios do Alpendre OS, com volume: Madeira, Tesouro, Sóbrio (Claro e
+ Escuro) e Gelatina, em 8 cores. O Alpendre Claro vem com o Sóbrio Escuro e
+ o Alpendre Escuro com o Sóbrio Claro; os outros são escolhidos nas configurações
+ de cursor (KDE, Cinnamon e COSMIC).
+
 Package: alpendre-digitacao
 Version: 0.4.0~dev6
 Architecture: all
@@ -1187,6 +1207,31 @@ Size: 2369172
 MD5sum: 4ee712a6ef182ba3fa158921db731634
 SHA1: 0550ec9618199b18ca08c78ff6b60890aed28a2c
 SHA256: d96bbc20aab948a571b30c742f8d3e5b3e906368568a140ef5378357e4095d4d
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), avatares do Alpendre no lugar dos do KDE, um deles
+ sorteado para a conta nova que não escolheu foto, menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas abrem no centro da tela.
+ Nos HDs mecânicos (SATA), liga a fila BFQ do disco, que abre os programas mais
+ rápido com o disco ocupado.
+
+Package: alpendre-kde-tema
+Version: 2026.12.31.14
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 5200
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores (>= 2026.12.30), xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2026.12.31.14_all.deb
+Size: 3172252
+MD5sum: bd2477381919158519631aba90ad5535
+SHA1: c6d17c2fbc7dc35d5ad94209ec864f72a78a48da
+SHA256: e173f812cc28f1dcabca9b65d3714849caef919204cd0988895448f032cf1308
 Section: kde
 Priority: optional
 Homepage: https://github.com/1tbps/alpendre-componentes
