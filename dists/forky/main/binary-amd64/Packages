@@ -1290,6 +1290,26 @@ Description: botões redondos estilo macOS nas janelas (Alpendre OS)
  esquema de cores do Alpendre.
  Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
 
+Package: alpendre-kwin-botoes
+Version: 2026.12.31+kwin6.7.4-3
+Architecture: amd64
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 1012
+Depends: kwin-wayland (= 4:6.7.4-3)
+Filename: pool/forky/a/alpendre-kwin-botoes/alpendre-kwin-botoes_2026.12.31+kwin6.7.4-3_amd64.deb
+Size: 178440
+MD5sum: 52d488a1411ee8d88388367c66fb2454
+SHA1: d5f0919f23295e32595703b406b6c2063670ca3f
+SHA256: a46f76b4e6840c94ee80bb1aa08b14e2db99c599614a2993b3791e3b45c5d778
+Section: kde
+Priority: optional
+Homepage: https://github.com/kupiqu/SierraBreezeEnhanced
+Description: botões redondos estilo macOS nas janelas (Alpendre OS)
+ Decoração de janelas Alpendre, feita com o "Sierra Breeze Enhanced" (de kupiqu e colaboradores),
+ baseada no Breeze: botões redondos de fechar, minimizar e maximizar, seguindo o
+ esquema de cores do Alpendre.
+ Compilado para o KWin 4:6.7.4-3 (precisa ser recompilado a cada versão do Plasma).
+
 Package: alpendre-kwin-cantos
 Version: 2026.12.11+kwin6.7.4-3
 Architecture: amd64
