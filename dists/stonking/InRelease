@@ -6,7 +6,7 @@ Label: Alpendre OS
 Suite: stonking
 Codename: stonking
 Version: 26.10
-Date: Thu, 31 Dec 2026 20:47:07 +0000
+Date: Thu, 31 Dec 2026 20:48:01 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Ubuntu 26.10: pacotes próprios
@@ -20,8 +20,8 @@ SHA256:
  5724cf52b62cb609fe6b9ca71e76bef3c2a51bf758635acf31ba320d0a5823c4               93 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCaza/SwAKCRBN9zZ0pab8
-ACDVAPoDop6mg0PHS+SUH0daI2MNl6rrhrVsKJLYhST/14/BcwD+MA6Ieuac/jH6
-2Dda2F/nrP+wPmwAK6O6Bvxb5JhQdwQ=
-=laAz
+iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCaza/gQAKCRBN9zZ0pab8
+AEKsAP9FxUoFEkaNBAaIBK+j5zPIHlVf5dqZrHFekdt4qhyz+AEA/AoStEsMmOcx
+PIurR7J8HCm7y9zaWBgyN1cR6hAEUwI=
+=VTa2
 -----END PGP SIGNATURE-----
