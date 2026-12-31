@@ -1230,6 +1230,26 @@ Description: identificação do Alpendre OS (nome e versão do sistema)
  do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: alpendre-release
+Version: 26.04.1
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 112
+Depends: base-files, gpg, pop-keyring
+Filename: pool/pop-resolute/a/alpendre-release/alpendre-release_26.04.1_all.deb
+Size: 15064
+MD5sum: 81979349300cee6839d51d0978d0f7db
+SHA1: c68e6cd7a580c48e8512d25386507de32b15555d
+SHA256: 6ddac98e3fbdfb7f58e7a50c003f02de840450741c9dc673d5b0aebb59243c76
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/alpendre-os-pop
+Description: identificação do Alpendre OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Alpendre OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
 Package: cosmic-greeter
 Version: 1.12.0~1797951859~26.04~55719f9+alpendre1
 Architecture: amd64

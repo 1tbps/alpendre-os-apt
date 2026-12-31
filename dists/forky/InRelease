@@ -6,7 +6,7 @@ Label: Alpendre OS
 Suite: forky
 Codename: forky
 Version: 14
-Date: Thu, 31 Dec 2026 03:16:59 +0000
+Date: Thu, 31 Dec 2026 03:17:43 +0000
 Architectures: amd64 all
 Components: main
 Description: Alpendre OS base Debian testing (forky): pacotes próprios
@@ -20,8 +20,8 @@ SHA256:
  3d52af039e612182bb8b0e946aa8f186a553492eb47b2ecacef29d7d814201e5               90 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazXJKwAKCRBN9zZ0pab8
-APrjAP40ERo8nW0yHifwCx/dwVi3EVRK/n1FOsEUkrycEgTK2AEAtc91bE2dSCN3
-9MSTW+N1OaSFt6syUXRh9WhQ2RelsAk=
-=tGzH
+iHUEARYKAB0WIQRLi5FSji5j5gJ89ahN9zZ0pab8AAUCazXJVwAKCRBN9zZ0pab8
+AEd7AP9IHzWZGk2aKFzvkCYzThdNRNfhj6YjSUsQK3DDvUYIowEA7wNoFyIrXimY
+9X64uAoOCujZbi5MLiYs7IW/SS1qqw4=
+=0oMR
 -----END PGP SIGNATURE-----
