@@ -1887,3 +1887,23 @@ Description: identificação do Alpendre OS (nome e versão do sistema)
  do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
  lsb_release e ao login em modo texto.
 
+Package: alpendre-release
+Version: 26.10.6
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 136
+Depends: base-files, gpg
+Filename: pool/stonking/a/alpendre-release/alpendre-release_26.10.6_all.deb
+Size: 21164
+MD5sum: c552a7dc57cf7f12884edcab136a5548
+SHA1: 80950fef6e910916128da04b9b922c1136e22b11
+SHA256: 5af62f0a01656dd592940fd08379d7b74e7fc33acf2448523a86c6d0c7e4a3d3
+Section: admin
+Priority: important
+Homepage: https://github.com/1tbps/alpendre-os-ubuntu
+Description: identificação do Alpendre OS (nome e versão do sistema)
+ Troca o /usr/lib/os-release, o /etc/issue e o /etc/issue.net do Ubuntu pelos do
+ Alpendre OS, por desvio do dpkg (dpkg-divert). Assim as atualizações do base-files
+ do Ubuntu não devolvem o nome "Ubuntu" às Configurações, ao fastfetch, ao
+ lsb_release e ao login em modo texto.
+
