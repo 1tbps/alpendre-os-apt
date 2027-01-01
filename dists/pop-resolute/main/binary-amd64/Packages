@@ -591,6 +591,31 @@ Description: ícones do Alpendre OS (pastas e programas do sistema)
  ícones vêm do tema que o sistema já usa. Aparecem em Configurações do sistema >
  Ícones (KDE) e em Configurações > Temas (Cinnamon).
 
+Package: alpendre-icones
+Version: 2027.01.01.3
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 5236
+Breaks: alpendre-kde-tema (<< 2026.12.29.2)
+Filename: pool/comum/a/alpendre-icones/alpendre-icones_2027.01.01.3_all.deb
+Size: 31304
+MD5sum: e720127a6b7dc02f77646d239abc62fd
+SHA1: 171dd6b2318eb87b8a5fb96978759db11e738984
+SHA256: 767db7a468f120bcb68c3f735d2c38af2ff1d2eed51b1510b36e37216457ffa4
+Section: x11
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: ícones do Alpendre OS (pastas e programas do sistema)
+ As pastas, o gerenciador de arquivos, a loja, o terminal, as configurações, a
+ lixeira, o computador e os documentos do Office e do LibreOffice (texto,
+ planilha e apresentação) em quatro estilos, para o usuário escolher: Porta (o
+ padrão, a porta do logo), Porta Suave (contorno fino), Telhado (casa com
+ alpendre) e Arco (liso e moderno). No KDE, a Porta, a Porta Suave e o Arco
+ seguem a cor de destaque do sistema.
+ Cada estilo tem a versão para temas claros e a para temas escuros. Os outros
+ ícones vêm do tema que o sistema já usa. Aparecem em Configurações do sistema >
+ Ícones (KDE) e em Configurações > Temas (Cinnamon).
+
 Package: alpendre-icones-extras
 Version: 2026.12.11
 Architecture: all
