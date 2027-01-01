@@ -1445,6 +1445,31 @@ Description: aparência do Alpendre OS no KDE Plasma
  Nos HDs mecânicos (SATA), liga a fila BFQ do disco, que abre os programas mais
  rápido com o disco ocupado.
 
+Package: alpendre-kde-tema
+Version: 2027.01.01
+Architecture: all
+Maintainer: Alpendre OS Project <noreply@alpendre-os.invalid>
+Installed-Size: 5420
+Depends: plasma-desktop, breeze, elementary-xfce-icon-theme, sddm-theme-breeze, kde-config-gtk-style, breeze-gtk-theme, alpendre-icones, alpendre-cursores (>= 2026.12.30), xz-utils
+Recommends: alpendre-estilo-aplicativo, alpendre-kwin-cantos, alpendre-kwin-botoes, alpendre-kwin-vidro, alpendre-sem-breeze
+Filename: pool/comum/a/alpendre-kde-tema/alpendre-kde-tema_2027.01.01_all.deb
+Size: 3360892
+MD5sum: 61a23da0d1f62c459100571b0adf928a
+SHA1: 9313c592be1610175129ea4aadeda3fc7b1bc919
+SHA256: 8db8549bc41d6261ba7d2cd47796aa5d988bcb938fe5bce9c033dd4261cb9974
+Section: kde
+Priority: optional
+Homepage: https://github.com/1tbps/alpendre-componentes
+Description: aparência do Alpendre OS no KDE Plasma
+ Temas globais Alpendre Claro e Alpendre Escuro (base Breeze, painel translúcido,
+ aplicativos GTK acompanham), avatares do Alpendre no lugar dos do KDE, um deles
+ sorteado para a conta nova que não escolheu foto, menu com ícones coloridos nas categorias,
+ tela de login do Alpendre (foto do usuário digitado, para computadores no
+ domínio, e teclado numérico ligado) e padrões do KWin (transparência,
+ desfoque e contorno colorido nas janelas). As janelas abrem no centro da tela.
+ Nos HDs mecânicos (SATA), liga a fila BFQ do disco, que abre os programas mais
+ rápido com o disco ocupado.
+
 Package: alpendre-oh-my-bash
 Version: 2026.12.11
 Architecture: all
